@@ -61,3 +61,6 @@ macOS 14 이상, Apple Silicon 맥, Xcode Command Line Tools(`xcode-select --ins
 ## 그만 쓰려면
 파일은 지정 폴더 안의 숨김 폴더 `.vault`에 있습니다. **`.vault`를 지우면 모든 파일을 잃습니다.**
 앱의 더 보기 메뉴에서 "전체 내보내기"로 꺼내 확인한 뒤, `chmod -RN <지정 폴더>`로 삭제 방지를 풀고 지우세요.
+
+## 라이선스
+[MIT](LICENSE)
